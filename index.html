@@ -37,9 +37,14 @@ main{max-width:860px;margin:0 auto;padding:0 22px 40px}
 .price{font-size:16px;font-weight:600;margin-top:12px}
 .note{font-size:12.5px;color:var(--mute);margin-top:2px}
 .prints{margin-top:10px;font-size:13px}.prints .ph{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}.prints ul{list-style:none;margin:0;padding:0;max-width:300px}.prints li{display:flex;justify-content:space-between;gap:16px;padding:2px 0}.prints .pn{font-size:11.5px;color:var(--mute);margin-top:6px;max-width:360px;line-height:1.45}
-.links{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
-.links a{text-decoration:none;border-bottom:1px solid #bbb;padding-bottom:1px}
-.links a:hover{border-color:var(--ink)}
+.links{margin-top:16px}
+.links .lh{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.links .lrow{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:baseline;gap:7px;text-decoration:none;border:1px solid var(--ink);border-radius:999px;padding:6px 13px;font-size:14px;color:var(--ink);background:#fff}
+.links a:hover{background:var(--ink);color:#fff}
+.links .lk{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.links .ar{font-size:12px}
+.work:target{background:linear-gradient(#fff6e4,#fff6e4) padding-box;box-shadow:0 0 0 14px #fff6e4;border-radius:2px}
 details{margin-top:16px;border-top:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;padding:10px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 summary::-webkit-details-marker{display:none}
@@ -62,11 +67,11 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
   <h1>Artists on Sullivan</h1>
   <div class="venue"><span>Congregation Magen David of Manhattan</span><span>177 Sullivan Street, New York</span><span>On view December 10–14, 2026</span></div>
   <p class="benefit">50% of proceeds from every sale benefit Congregation Magen David of Manhattan.</p>
-  <p class="intro">Works are listed by number, matching the number on each wall label. Tap an artist’s link to see more of their work.</p>
+  <p class="intro">Works are listed by number, matching the number on each wall label. Scanning the code on a label brings you straight to that work. Under each work, tap the links to visit the artist’s Instagram or website.</p>
 </header>
 <div class="tools"><div class="in">
   <input id="q" type="search" placeholder="Search artist or title" aria-label="Search artist or title">
-  <select id="a" aria-label="Jump to artist"><option value="">All artists</option><option>Gabrielle Broome</option><option>Fortune Chalme</option><option>Rina Dweck</option><option>Julienne Dweck</option><option>Rochelle Dweck</option><option>Annie Dweck</option><option>Arielle Hadad Eliau</option><option>Mia Erdos</option><option>Allie Fallack</option><option>Eliana Fuld</option><option>Arnaud Gibersztajn</option><option>Victor Gindi</option><option>Yael Goverover</option><option>Danielle Habert</option><option>Joseph Hedaya</option><option>Sally Jaradeh</option><option>Jensen</option><option>Diana Kurz</option><option>Fortune Laboz</option><option>Audrey Laboz</option><option>Betty Laboz</option><option>Taliah Lati</option><option>UBAB MAD</option><option>Lenore Mizrachi-Cohen</option><option>Michal Nachmany</option><option>Allie Saada</option><option>Sophia Salem</option><option>Olivia Salim</option><option>Shelley Shamah</option><option>Penny Sidi</option><option>Aimee Swed</option></select>
+  <select id="a" aria-label="Jump to artist"><option value="">All artists</option><option>Gabrielle Broome</option><option>Fortune Chalme</option><option>Annie Dweck</option><option>Rina Dweck</option><option>Julienne Dweck</option><option>Rochelle Dweck</option><option>Arielle Hadad Eliau</option><option>Mia Erdos</option><option>Allie Fallack</option><option>Eliana Fuld</option><option>Arnaud Gibersztajn</option><option>Victor Gindi</option><option>Yael Goverover</option><option>Danielle Habert</option><option>Joseph Hedaya</option><option>Sally Jaradeh</option><option>Jensen</option><option>Diana Kurz</option><option>Betty Laboz</option><option>Fortune Laboz</option><option>Audrey Laboz</option><option>Taliah Lati</option><option>UBAB MAD</option><option>Lenore Mizrachi-Cohen</option><option>Michal Nachmany</option><option>Allie Saada</option><option>Sophia Salem</option><option>Olivia Salim</option><option>Shelley Shamah</option><option>Penny Sidi</option><option>Aimee Swed</option></select>
 </div></div>
 <main id="list">
 <article class="work" id="no-1" data-s="arnaud gibersztajn composition 317 oil on canvas">
@@ -77,7 +82,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Composition 317</i>, 2019</h3>
     <div class="meta"><div>Oil on canvas</div><div>61 × 36¾ × 2 in.</div></div>
     <div class="price">$6,000</div>
-    <div class="links"><a href="https://instagram.com/arnaudpainter" target="_blank" rel="noopener">@arnaudpainter</a> <a href="https://arnaudpainter.com" target="_blank" rel="noopener">arnaudpainter.com</a></div>
+    <div class="links"><div class="lh">More from Arnaud Gibersztajn</div><div class="lrow"><a href="https://instagram.com/arnaudpainter" target="_blank" rel="noopener"><span class="lk">Instagram</span>@arnaudpainter <span class="ar">↗</span></a><a href="https://arnaudpainter.com" target="_blank" rel="noopener"><span class="lk">Website</span>arnaudpainter.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -89,7 +94,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>A Villanelle for the Artist</i></h3>
     <div class="meta"><div>Poem</div><div>11 × 8½ in.</div></div>
     <div class="price">$100</div>
-    <div class="links"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener">@annie__dweck</a></div>
+    <div class="links"><div class="lh">More from Annie Dweck</div><div class="lrow"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener"><span class="lk">Instagram</span>@annie__dweck <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -101,7 +106,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Aleppo</i></h3>
     <div class="meta"><div>Poem</div><div>11 × 8½ in.</div></div>
     <div class="price">$100</div>
-    <div class="links"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener">@annie__dweck</a></div>
+    <div class="links"><div class="lh">More from Annie Dweck</div><div class="lrow"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener"><span class="lk">Instagram</span>@annie__dweck <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Inspired by “Sumac in Winter” by Mary O’Donnell.</p></div></details>
   </div>
 </article>
@@ -113,7 +118,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>The Burning Bush</i></h3>
     <div class="meta"><div>Poem</div><div>11 × 8½ in.</div></div>
     <div class="price">$100</div>
-    <div class="links"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener">@annie__dweck</a></div>
+    <div class="links"><div class="lh">More from Annie Dweck</div><div class="lrow"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener"><span class="lk">Instagram</span>@annie__dweck <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Inspired by “The Language Issue” by Nuala Ní Dhomhnaill.</p></div></details>
   </div>
 </article>
@@ -125,7 +130,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>The Eye Finds Me</i></h3>
     <div class="meta"><div>Poem</div><div>11 × 8½ in.</div></div>
     <div class="price">$100</div>
-    <div class="links"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener">@annie__dweck</a></div>
+    <div class="links"><div class="lh">More from Annie Dweck</div><div class="lrow"><a href="https://instagram.com/annie__dweck" target="_blank" rel="noopener"><span class="lk">Instagram</span>@annie__dweck <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -137,7 +142,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Bangs</i>, 2022</h3>
     <div class="meta"><div>Raw canvas, synthetic hair, chiffon, lace ribbon, lace doilies, thread and glue</div><div>45 × 12 in.</div></div>
     <div class="price">$3,000</div>
-    <div class="links"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener">@rina__newyork</a></div>
+    <div class="links"><div class="lh">More from Rina Dweck</div><div class="lrow"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rina__newyork <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -149,7 +154,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Born Right Here (Study XIV)</i>, 2025</h3>
     <div class="meta"><div>Synthetic hair, thread, string, yarn, craft decorations, wishbones, acrylic paint, paint pen and paper collage on paper</div><div>60 × 9 in.</div></div>
     <div class="price">$675</div>
-    <div class="links"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener">@rina__newyork</a></div>
+    <div class="links"><div class="lh">More from Rina Dweck</div><div class="lrow"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rina__newyork <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -161,7 +166,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Shabbos Light</i>, 2026</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>24 × 18 in.</div></div>
     <div class="price">$2,000</div>
-    <div class="links"><a href="https://instagram.com/artsbyeliana" target="_blank" rel="noopener">@artsbyeliana</a></div>
+    <div class="links"><div class="lh">More from Eliana Fuld</div><div class="lrow"><a href="https://instagram.com/artsbyeliana" target="_blank" rel="noopener"><span class="lk">Instagram</span>@artsbyeliana <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Shabbat candles surrounded by Hebrew letters, representing the beauty and warmth of Jewish tradition.</p></div></details>
   </div>
 </article>
@@ -173,7 +178,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Modeh Ani</i>, 2026</h3>
     <div class="meta"><div>Cyanotype on paper</div><div>42 × 42 in.</div></div>
     <div class="price">$1,200 unframed · $2,200 framed</div>
-    <div class="links"><a href="https://instagram.com/by_o_salim_" target="_blank" rel="noopener">@by_o_salim_</a></div>
+    <div class="links"><div class="lh">More from Olivia Salim</div><div class="lrow"><a href="https://instagram.com/by_o_salim_" target="_blank" rel="noopener"><span class="lk">Instagram</span>@by_o_salim_ <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Modeh Ani is the Jewish morning prayer, expressing gratitude to God for returning our souls and giving us another day. Using sunlight to create this piece felt like the perfect way to bring the meaning of the prayer to life.</p><p>I coated the paper with a light-sensitive solution and placed a sheet of clear acetate (on which I had previously painted the words) over the treated paper. After exposing it to sunlight, I rinsed the paper and sprayed it with a hydrogen peroxide solution to deepen the blue. The exposed areas turned dark blue, while the covered areas stayed light.</p></div></details>
   </div>
 </article>
@@ -185,19 +190,19 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Praying Through the Plague</i>, 2020</h3>
     <div class="meta"><div>Archival matte print</div><div>24 × 16 in.</div></div>
     <div class="price">$500</div>
-    <div class="links"><a href="https://instagram.com/vgindiphoto" target="_blank" rel="noopener">@vgindiphoto</a> <a href="https://www.gindiphoto.com" target="_blank" rel="noopener">gindiphoto.com</a></div>
+    <div class="links"><div class="lh">More from Victor Gindi</div><div class="lrow"><a href="https://instagram.com/vgindiphoto" target="_blank" rel="noopener"><span class="lk">Instagram</span>@vgindiphoto <span class="ar">↗</span></a><a href="https://www.gindiphoto.com" target="_blank" rel="noopener"><span class="lk">Website</span>gindiphoto.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Passover is approaching. A time traditionally filled with family, friends, and community. Spring is in the air, and for many, this season usually brings celebrations, gatherings, and perhaps even a trip somewhere special.</p><p>But this year was different.</p><p>The world felt heavy. The news was dark, uncertainty hung in the air, and the familiar rhythms of life had come to a sudden halt. There were no minyanim, no family gatherings, no friends coming together. Even a simple encounter on the street felt strange, as familiar faces disappear behind protective masks.</p><p>I wanted to create an image that captured a small part of this extraordinary moment in time.</p><p>A man stands alone outside his synagogue, wrapped in his tallit, a prayer book in his hands and a mask covering his face. A place normally filled with prayer and community now stands quiet behind him.</p><p>The lighting is intentional. The surrounding darkness reflects the weight of the moment: the fear, the uncertainty, and the isolation. Yet the man and the Star of David above him remain illuminated. Despite everything, Passover is still approaching. Tradition continues. Faith endures.</p><p>There is a tension between darkness and light, between isolation and belonging, between fear and hope. These conflicting emotions are not easy to carry, and in difficult times, it can be all too easy to lose ourselves in the darkness.</p><p>But perhaps that is when faith, family, and community matter most. Even when we cannot physically come together, the things that connect us remain.</p><p>And sometimes, simply holding on is an act of hope.</p></div></details>
   </div>
 </article>
-<article class="work" id="no-11" data-s="danielle habert replica ">
+<article class="work" id="no-11" data-s="danielle habert replica oil on acm panel">
   <div class="pic"><img src="w-danielle-replica.jpg" alt="Replica by Danielle Habert" loading="lazy"></div>
   <div class="info">
     <div class="num">11</div>
     <h2 class="artist">Danielle Habert</h2>
     <h3 class="title"><i>Replica</i>, 2024</h3>
-    <div class="meta"><div>20 × 16 in.</div></div>
+    <div class="meta"><div>Oil on ACM panel</div><div>20 × 16 in.</div></div>
     <div class="price">$15,000</div>
-    <div class="links"><a href="https://instagram.com/danz.nyc" target="_blank" rel="noopener">@danz.nyc</a> <a href="https://daniellehabert.com" target="_blank" rel="noopener">daniellehabert.com</a></div>
+    <div class="links"><div class="lh">More from Danielle Habert</div><div class="lrow"><a href="https://instagram.com/danz.nyc" target="_blank" rel="noopener"><span class="lk">Instagram</span>@danz.nyc <span class="ar">↗</span></a><a href="https://daniellehabert.com" target="_blank" rel="noopener"><span class="lk">Website</span>daniellehabert.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -209,7 +214,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Locked Garden</i>, 2024</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>40 × 16 in.</div></div>
     <div class="price">$640</div>
-    <div class="links"><a href="https://instagram.com/songsofshira" target="_blank" rel="noopener">@songsofshira</a></div>
+    <div class="links"><div class="lh">More from Gabrielle Broome</div><div class="lrow"><a href="https://instagram.com/songsofshira" target="_blank" rel="noopener"><span class="lk">Instagram</span>@songsofshira <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Made with swirling organic lines in pastel colors that drip with longing and desire. Two trees rise over the background like a womb, both guarding the garden and becoming the garden itself.</p><p>This painting explores the way a woman guards herself. Being Shomer Negiah, I felt like a locked garden, wanting to protect the entrance to myself while longing for love and marriage. I understood that holiness, too, held a key.</p><p>I painted while longing for Shabbat and for love, drawing inspiration from the locked garden in Shir HaShirim: “A garden locked.” On a soul level, the garden represents the divine hidden within each of us. Through creative expression, prayer to Hashem, and the work of doing good, we discover the keys within ourselves. In opening our inner gardens, the world too can become a garden of mutual care and loving appreciation.</p></div></details>
   </div>
 </article>
@@ -221,7 +226,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Gwoździec Synagogue</i>, 2025</h3>
     <div class="meta"><div>Screen print</div><div>11 × 8½ in.</div></div>
     <div class="price">$500</div>
-    <div class="links"><a href="https://instagram.com/jjhedaya" target="_blank" rel="noopener">@jjhedaya</a></div>
+    <div class="links"><div class="lh">More from Joseph Hedaya</div><div class="lrow"><a href="https://instagram.com/jjhedaya" target="_blank" rel="noopener"><span class="lk">Instagram</span>@jjhedaya <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Gwoździec Synagogue: worm’s-eye axonometric section of the roof structure and painted ceiling.</p></div></details>
   </div>
 </article>
@@ -233,19 +238,19 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Eshet Chayil Aterer Baala</i>, 2025</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>48 × 36 in.</div></div>
     <div class="price">$1,600</div>
-    <div class="links"><a href="https://instagram.com/songsofshira" target="_blank" rel="noopener">@songsofshira</a></div>
+    <div class="links"><div class="lh">More from Gabrielle Broome</div><div class="lrow"><a href="https://instagram.com/songsofshira" target="_blank" rel="noopener"><span class="lk">Instagram</span>@songsofshira <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>A painting about the Eshet Chayil, the Woman of Valor, through the Hebrew letter Zayin (ז), seven, a symbol of completion. My work weaves personal experience with the depths of Chassidus, bringing the mind and heart together through the beauty of divine secrets.</p><p>In my own longing for perfection, I have often lost what was already in front of me, chasing what could have been rather than tasting the holiness of what is. The Eshet Chayil becomes a mirror for this journey: her endless labor, her devotion, and the pleasure found in doing God’s will.</p><p>Through the seven heavens, the Shins of tefillin, the masculine and feminine, and the sapphire light of Atik, I explore a divine harmony beyond what the mind can comprehend. The swirling blue clouds hold her song: a reminder to keep singing to God through longing, heartache, and the work of becoming divine and present.</p></div></details>
   </div>
 </article>
-<article class="work" id="no-15" data-s="mia erdos vessel of light ">
+<article class="work" id="no-15" data-s="mia erdos vessel of light charcoal on paper">
   <div class="pic"><img src="w-mia-vessel.jpg" alt="Vessel of Light by Mia Erdos" loading="lazy"></div>
   <div class="info">
     <div class="num">15</div>
     <h2 class="artist">Mia Erdos</h2>
     <h3 class="title"><i>Vessel of Light</i>, 2026</h3>
-    <div class="meta"><div>12 × 9 in.</div></div>
-    
-    <div class="links"><a href="https://instagram.com/miaerdos" target="_blank" rel="noopener">@miaerdos</a></div>
+    <div class="meta"><div>Charcoal on paper</div><div>14 × 11 in.</div></div>
+    <div class="price">$680</div>
+    <div class="links"><div class="lh">More from Mia Erdos</div><div class="lrow"><a href="https://instagram.com/miaerdos" target="_blank" rel="noopener"><span class="lk">Instagram</span>@miaerdos <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -257,7 +262,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Faith/Trust/Confidence (ثقة)</i>, 2026</h3>
     <div class="meta"><div>Ink on paper</div><div>10 × 8 in.</div></div>
     <div class="price">$300</div>
-    <div class="links"><a href="https://instagram.com/lenorecohen" target="_blank" rel="noopener">@lenorecohen</a> <a href="https://www.lenorecohen.com" target="_blank" rel="noopener">lenorecohen.com</a></div>
+    <div class="links"><div class="lh">More from Lenore Mizrachi-Cohen</div><div class="lrow"><a href="https://instagram.com/lenorecohen" target="_blank" rel="noopener"><span class="lk">Instagram</span>@lenorecohen <span class="ar">↗</span></a><a href="https://www.lenorecohen.com" target="_blank" rel="noopener"><span class="lk">Website</span>lenorecohen.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -266,7 +271,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
   <div class="info">
     <div class="num">17</div>
     <h2 class="artist">Betty Laboz</h2>
-    <h3 class="title"><i>Challah</i></h3>
+    <h3 class="title"><i>Challah</i>, 2026</h3>
     <div class="meta"><div>Oil pastel on paper</div><div>12 × 9 in.</div></div>
     <div class="price">$574</div>
     <div class="links"></div>
@@ -281,7 +286,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Promised Land</i>, 2016</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>21 × 17 × 1½ in.</div></div>
     <div class="price">$450</div>
-    <div class="links"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener">@psidi530</a></div>
+    <div class="links"><div class="lh">More from Penny Sidi</div><div class="lrow"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener"><span class="lk">Instagram</span>@psidi530 <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>A steep uphill path under an ominous sky. This Northern Israeli town is filled with trees, flowers and yet takes nothing for granted.</p></div></details>
   </div>
 </article>
@@ -293,7 +298,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Pink Flowers</i>, 2021</h3>
     <div class="meta"><div>Oil</div><div>14 × 12 in.</div></div>
     <div class="price">$4,500</div>
-    <div class="links"><a href="https://instagram.com/dianakurzartist" target="_blank" rel="noopener">@dianakurzartist</a> <a href="https://www.dianakurz.com" target="_blank" rel="noopener">dianakurz.com</a></div>
+    <div class="links"><div class="lh">More from Diana Kurz</div><div class="lrow"><a href="https://instagram.com/dianakurzartist" target="_blank" rel="noopener"><span class="lk">Instagram</span>@dianakurzartist <span class="ar">↗</span></a><a href="https://www.dianakurz.com" target="_blank" rel="noopener"><span class="lk">Website</span>dianakurz.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This painting was chosen by the US State Department for exhibition at the US Embassy in Kuala Lumpur, 2024–25.</p></div></details>
   </div>
 </article>
@@ -305,7 +310,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>We’ll Make It; I Swear</i>, 2024</h3>
     <div class="meta"><div>Charcoal on tan paper</div><div>18 × 18 in.</div></div>
     <div class="price">$1,300</div>
-    <div class="links"><a href="https://instagram.com/jukebox.gallery" target="_blank" rel="noopener">@jukebox.gallery</a></div>
+    <div class="links"><div class="lh">More from Sophia Salem</div><div class="lrow"><a href="https://instagram.com/jukebox.gallery" target="_blank" rel="noopener"><span class="lk">Instagram</span>@jukebox.gallery <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This was done for my senior year color war commons collage. The theme was defense, and I was asked to create something that would resemble a brotherhood that’s worth defending. I decided that grasping hands was a good fit, because after October 7th, every Jew, no matter the background, was able to find a brother in the next, and we knew that despite our cultural differences, we needed to defend each other and hold each other’s hand through the turmoil. The title is derived from the Bon Jovi hit “Livin’ on a Prayer.”</p></div></details>
   </div>
 </article>
@@ -317,7 +322,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Zikhron Ya’akov</i>, 2026</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>14 × 11 in.</div></div>
     <div class="price">$200</div>
-    <div class="links"><a href="https://instagram.com/by.daybreak.studios" target="_blank" rel="noopener">@by.daybreak.studios</a></div>
+    <div class="links"><div class="lh">More from Sally Jaradeh</div><div class="lrow"><a href="https://instagram.com/by.daybreak.studios" target="_blank" rel="noopener"><span class="lk">Instagram</span>@by.daybreak.studios <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This painting depicts a summer landscape scene in Zikhron Ya’akov, Israel. The impressionist style captures the warmth and beauty of the town through expressive brushstrokes and vibrant colors, creating a sense of movement and natural light.</p></div></details>
   </div>
 </article>
@@ -329,7 +334,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Flowers</i>, 2022</h3>
     <div class="meta"><div>Watercolor on paper</div><div>30 × 22 in.</div></div>
     <div class="price">$500</div>
-    <div class="links"><a href="https://instagram.com/yg243" target="_blank" rel="noopener">@yg243</a></div>
+    <div class="links"><div class="lh">More from Yael Goverover</div><div class="lrow"><a href="https://instagram.com/yg243" target="_blank" rel="noopener"><span class="lk">Instagram</span>@yg243 <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This floral painting celebrates nature, color, and movement. A rich assortment of flowers, including deep red roses, pink lilies, delicate blue blossoms, purple flowers, and a large creamy-white bloom, fills the composition. Their lush green stems and leaves intertwine, creating a sense of abundance and vitality.</p><p>The background is divided into colorful geometric sections of soft yellow, pink, and blue, decorated with playful floral patterns and abstract shapes that add texture and visual interest. The flowers vary in scale and style, from carefully layered petals to loose, expressive brushstrokes, giving the painting a lively, almost whimsical character.</p><p>Overall, the painting conveys warmth, optimism, and an exuberant love of flowers, combining the spontaneity of expressive art with the timeless beauty of a blooming garden.</p></div></details>
   </div>
 </article>
@@ -341,7 +346,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Worry</i>, 2017</h3>
     <div class="meta"><div>Acrylic on wood</div><div>10 × 10 in.</div></div>
     <div class="price">$150</div>
-    <div class="links"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener">@psidi530</a></div>
+    <div class="links"><div class="lh">More from Penny Sidi</div><div class="lrow"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener"><span class="lk">Instagram</span>@psidi530 <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Jewish worry compounded.</p></div></details>
   </div>
 </article>
@@ -353,7 +358,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Birkat Habayit – Blessing for the Home</i>, 2026</h3>
     <div class="meta"><div>Watercolor on paper</div><div>20 × 16 in.</div></div>
     <div class="price">$2,000</div>
-    <div class="links"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener">@ariellehadadart</a> <a href="https://ariellehadadart.com" target="_blank" rel="noopener">ariellehadadart.com</a></div>
+    <div class="links"><div class="lh">More from Arielle Hadad Eliau</div><div class="lrow"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@ariellehadadart <span class="ar">↗</span></a><a href="https://ariellehadadart.com" target="_blank" rel="noopener"><span class="lk">Website</span>ariellehadadart.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -365,7 +370,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Gam Zeh Ya’avor, Gam Zu L’tovah (set of 2)</i>, 2026</h3>
     <div class="meta"><div>Ceramic stoneware plates</div><div>11 in. diameter each</div></div>
     <div class="price">$1,200</div>
-    <div class="links"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener">@ariellehadadart</a> <a href="https://ariellehadadart.com" target="_blank" rel="noopener">ariellehadadart.com</a></div>
+    <div class="links"><div class="lh">More from Arielle Hadad Eliau</div><div class="lrow"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@ariellehadadart <span class="ar">↗</span></a><a href="https://ariellehadadart.com" target="_blank" rel="noopener"><span class="lk">Website</span>ariellehadadart.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -377,7 +382,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Shabbos Dance!</i>, 2026</h3>
     <div class="meta"><div>Ceramic stoneware</div><div>10 × 15 in.</div></div>
     <div class="price">$450</div>
-    <div class="links"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener">@ariellehadadart</a> <a href="https://ariellehadadart.com" target="_blank" rel="noopener">ariellehadadart.com</a></div>
+    <div class="links"><div class="lh">More from Arielle Hadad Eliau</div><div class="lrow"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@ariellehadadart <span class="ar">↗</span></a><a href="https://ariellehadadart.com" target="_blank" rel="noopener"><span class="lk">Website</span>ariellehadadart.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Inspired by Henri Matisse’s iconic painting The Dance, this piece reimagines the original dancers as rabbis and Jewish men dancing the hora.</p></div></details>
   </div>
 </article>
@@ -389,7 +394,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Scalyn Synagogue, Damascus, Syria</i>, 2026</h3>
     <div class="meta"><div>Acrylic on wood</div><div>8 × 8 in.</div></div>
     <div class="price">$375</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>After a photograph by Samuel Gruber. This painting comes from one of Samuel Gruber’s black and white photographs of the Scalyn Synagogue in Damascus. I have found no record of this synagogue online or in any archive, and his photographs may be among the only evidence that it ever existed. In repainting it, I bring color and life back to a space that could otherwise be erased, so that it is seen, remembered and given its place in our history once more.</p></div></details>
   </div>
 </article>
@@ -401,7 +406,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Abu Shaif Synagogue, Zliten, Libya</i>, 2025</h3>
     <div class="meta"><div>Pastel on paper</div><div>9 × 12 in.</div></div>
     <div class="price">$450</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This drawing began on Diarna, a digital archive of Jewish heritage sites across the Middle East and North Africa, where I often search for images of the synagogues our communities were forced to leave behind. Places like the Abu Shaif Synagogue in Zliten were where we prayed, gathered and cared for one another. The photographs that survive are often in black and white, so I reimagine them in bright, fluorescent color as a way of returning life to spaces that now sit empty. Through this work, the synagogue lives on as a relic of our shared past, held in memory and carried forward.</p></div></details>
   </div>
 </article>
@@ -413,7 +418,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Dishi Synagogue, Damascus, Syria</i>, 2026</h3>
     <div class="meta"><div>Acrylic on wood</div><div>7 × 5 in.</div></div>
     <div class="price">$300</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>After a photograph by Samuel Gruber. This small painting comes from one of Samuel Gruber’s photographs of the Dishi Synagogue in Damascus. What drew me in was the light pouring into the sanctuary, falling across the hanging lamps and adornments that once filled the room with warmth. Working at this intimate scale, I wanted to hold onto that glow, a reminder of how alive this space must have felt when our community gathered there to pray.</p></div></details>
   </div>
 </article>
@@ -425,7 +430,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Great Synagogue of Aleppo, Syria, Courtyard 7</i>, 2026</h3>
     <div class="meta"><div>Linocut on paper</div><div>6 × 4 in.</div></div>
     <div class="price">$150</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This print was pulled from a linoleum block I carved by hand. It shows the outdoor teva in the central courtyard of the Great Synagogue of Aleppo, the heart of Jewish life in Syria for centuries, where many communities gathered to pray, study and support one another. My family descends from Rabbi Shaul Dweck, who served as one of the chief rabbis there, and I return to this teva again and again in my work. For so many of us, it is the most recognizable symbol of the Syrian Jewish community, and carving it by hand is my way of holding that inheritance close.</p></div></details>
   </div>
 </article>
@@ -437,7 +442,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Haim Pinto Synagogue, Essaouira, Morocco</i>, 2025</h3>
     <div class="meta"><div>Acrylic on stretched muslin</div><div>12 × 12 in.</div></div>
     <div class="price">$600</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>I came across this image on the front page of Diarna and was drawn in right away. The Haim Pinto Synagogue in Essaouira was founded by Rabbi Haim Pinto, an 18th-century sage revered in his own lifetime as a tzadik and miracle worker. Essaouira was once home to one of Morocco’s largest Jewish communities, and although only a few families remain, this single room on the second floor of a modest building is still a living place of prayer and pilgrimage. Its archways, a shape that returns again and again in my work, feel to me like a signature of synagogues across the Middle East and North Africa. In Morocco they come alive in blue, and I wanted to paint this room in all its color, from the light blue woodwork to the checkered floor beneath, still carrying the life of the community that built it.</p></div></details>
   </div>
 </article>
@@ -449,7 +454,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Minyam Synagogue, Damascus, Syria</i>, 2025</h3>
     <div class="meta"><div>Acrylic on paper</div><div>12⅛ × 9 in.</div></div>
     <div class="price">$500</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>After a photograph by Samuel Gruber. This painting is based on a photograph by my college professor Samuel Gruber, who documented the synagogues of Syria firsthand. Outside the Minyam Synagogue in Damascus, he captured two boys walking down a sunlit street our ancestors once knew by heart. These doorways, arches and long shadows were home to our families, and today they are out of reach. I paint them to come to know them, placing myself back in that world one stroke at a time and holding onto a place that meant so much before it fades from memory.</p></div></details>
   </div>
 </article>
@@ -461,7 +466,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Pink Mezuzah &amp; Blue Mezuzah</i>, 2025</h3>
     <div class="meta"><div>Ceramic stoneware</div><div>9 × 2 in. and 7 × 1 in.</div></div>
     <div class="price">$150 each</div>
-    <div class="links"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener">@ariellehadadart</a> <a href="https://ariellehadadart.com" target="_blank" rel="noopener">ariellehadadart.com</a></div>
+    <div class="links"><div class="lh">More from Arielle Hadad Eliau</div><div class="lrow"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@ariellehadadart <span class="ar">↗</span></a><a href="https://ariellehadadart.com" target="_blank" rel="noopener"><span class="lk">Website</span>ariellehadadart.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -473,7 +478,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Title to come</i></h3>
     <div class="meta"></div>
     
-    <div class="links"><a href="https://taliahlati.my.canva.site/interiors" target="_blank" rel="noopener">taliahlati.my.canva.site</a></div>
+    <div class="links"><div class="lh">More from Taliah Lati</div><div class="lrow"><a href="https://taliahlati.my.canva.site/interiors" target="_blank" rel="noopener"><span class="lk">Website</span>taliahlati.my.canva.site <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -485,7 +490,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Frozen Okra (Ekel Project)</i>, 2025</h3>
     <div class="meta"><div>Watercolor on paper</div><div>8 × 10 in.</div></div>
     <div class="price">$300</div>
-    <div class="links"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener">@aimeeswed</a></div>
+    <div class="links"><div class="lh">More from Aimee Swed</div><div class="lrow"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener"><span class="lk">Instagram</span>@aimeeswed <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Ekel, meaning food in Arabic, explores narrative and cultural inheritance that food carries. Each art piece centers around a food specific to my experience as a second generation Egyptian/Syrian Jew in New York. Frozen staples and labor intensive traditional foods packaged for convenience.</p></div></details>
   </div>
 </article>
@@ -497,7 +502,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Brooklyn Figs (Ekel Project)</i>, 2025</h3>
     <div class="meta"><div>Watercolor on paper</div><div>8 × 10 in.</div></div>
     <div class="price">$300</div>
-    <div class="links"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener">@aimeeswed</a></div>
+    <div class="links"><div class="lh">More from Aimee Swed</div><div class="lrow"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener"><span class="lk">Instagram</span>@aimeeswed <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Ekel, meaning food in Arabic, explores narrative and cultural inheritance that food carries. Each art piece centers around a food specific to my experience as a second generation Egyptian/Syrian Jew in New York. Frozen staples and labor intensive traditional foods packaged for convenience.</p></div></details>
   </div>
 </article>
@@ -509,7 +514,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Frozen Molokai (Ekel Project)</i>, 2025</h3>
     <div class="meta"><div>Watercolor on paper</div><div>8 × 10 in.</div></div>
     <div class="price">$300</div>
-    <div class="links"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener">@aimeeswed</a></div>
+    <div class="links"><div class="lh">More from Aimee Swed</div><div class="lrow"><a href="https://instagram.com/aimeeswed" target="_blank" rel="noopener"><span class="lk">Instagram</span>@aimeeswed <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Ekel, meaning food in Arabic, explores narrative and cultural inheritance that food carries. Each art piece centers around a food specific to my experience as a second generation Egyptian/Syrian Jew in New York. Frozen staples and labor intensive traditional foods packaged for convenience.</p></div></details>
   </div>
 </article>
@@ -521,7 +526,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Shabbat Eve</i>, 2017</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>30 × 24 × ¾ in.</div></div>
     <div class="price">$950</div>
-    <div class="links"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener">@psidi530</a></div>
+    <div class="links"><div class="lh">More from Penny Sidi</div><div class="lrow"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener"><span class="lk">Instagram</span>@psidi530 <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>A mother in a quiet moment of reflection as she prepares to welcome Shabbat. The flowers are larger than life and surround her, bringing in the joyous promise of Shabbat to this moment of prayer and contemplation.</p></div></details>
   </div>
 </article>
@@ -533,7 +538,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Where Will He Take Me? (The Jewish Bride)</i>, 2015</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>24 × 24 × 1½ in.</div></div>
     <div class="price">$1,100</div>
-    <div class="links"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener">@psidi530</a></div>
+    <div class="links"><div class="lh">More from Penny Sidi</div><div class="lrow"><a href="https://instagram.com/psidi530" target="_blank" rel="noopener"><span class="lk">Instagram</span>@psidi530 <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>The young, veiled bride in a somber moment of reflection, prayer and inner contemplation before entering the chuppah.</p></div></details>
   </div>
 </article>
@@ -581,7 +586,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>The Great Synagogue of Aleppo Courtyard 5, Now</i>, 2022</h3>
     <div class="meta"><div>Oil on canvas</div><div>63 × 78 in.</div></div>
     <div class="price">$5,000</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -593,7 +598,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Tomb of Esther and Mordechai, Hamadan, Iran</i>, 2025</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>35 × 34½ in.</div></div>
     <div class="price">$2,800</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>This painting began with a photograph from Diarna of the Tomb of Esther and Mordechai in Hamadan, Iran. I was struck by the contrast in the image and by the expressions of a woman and child standing within it, a quiet moment that stayed with me long after I first saw it. The tomb still stands and remains a place of prayer and pilgrimage for many, and I painted it in vibrant color to capture the life and spiritual energy that continue to fill this holy site.</p></div></details>
   </div>
 </article>
@@ -605,7 +610,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Tadef Synagogue (Synagogue of Ezra), Syria</i>, 2022</h3>
     <div class="meta"><div>Oil on linen</div><div>31 × 23 in.</div></div>
     <div class="price">$1,800</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Local tradition holds that the prophet Ezra stopped in Tadef, just east of Aleppo, on his journey from Babylon to Jerusalem and built a synagogue there. For centuries, Aleppo’s Jews made pilgrimage to this site, especially around Shavuot, and spent their summers nearby. After our community left Syria, the synagogue fell into neglect, and in recent years it was badly damaged by looting and illegal excavation. What remains today is little more than its bare structure, stripped of adornment and surrounded by rubble. I painted it through color and simple, abstracted shapes, letting the light and shadow of those plain walls reveal a beauty that endures, and giving life back to a place that has lost nearly everything else.</p></div></details>
   </div>
 </article>
@@ -617,7 +622,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Hostage (Hope)</i>, 2026</h3>
     <div class="meta"><div>Acrylic and collage on canvas</div><div>36 × 36 in.</div></div>
     <div class="price">$4,800</div><div class="prints"><div class="ph">Also available as prints</div><ul><li><span>36 × 36 in. print</span><span>$900</span></li><li><span>30 × 30 in. print</span><span>$600</span></li></ul><div class="pn">All fine art prints are produced on archival paper. Each print size is limited to an edition of 10. A 1.5-inch white border is included in all print dimensions.</div></div>
-    <div class="links"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener">@juliennedweckstudio</a> <a href="https://www.juliennedweck.com" target="_blank" rel="noopener">juliennedweck.com</a></div>
+    <div class="links"><div class="lh">More from Julienne Dweck</div><div class="lrow"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener"><span class="lk">Instagram</span>@juliennedweckstudio <span class="ar">↗</span></a><a href="https://www.juliennedweck.com" target="_blank" rel="noopener"><span class="lk">Website</span>juliennedweck.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Created in reflection on the released hostages of October 7 and the ways they described sustaining hope and faith in captivity. As I completed the work on the anniversary of my father’s passing, it also became a meditation on grief: on finding light, healing and possibility beyond darkness.</p></div></details>
   </div>
 </article>
@@ -629,31 +634,31 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Shabbat Abundance</i>, 2026</h3>
     <div class="meta"><div>Framed archival print of acrylic collage, edition 2/10, signed</div><div>36 × 47 in.</div></div>
     <div class="price">$1,100</div><div class="prints"><div class="ph">Also available as prints</div><ul><li><span>36 × 47 in. print</span><span>$1,100</span></li><li><span>24 × 32 in. print</span><span>$600</span></li></ul><div class="pn">All fine art prints are produced on archival paper. Each print size is limited to an edition of 10. A 1.5-inch white border is included in all print dimensions.</div></div>
-    <div class="links"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener">@juliennedweckstudio</a> <a href="https://www.juliennedweck.com" target="_blank" rel="noopener">juliennedweck.com</a></div>
+    <div class="links"><div class="lh">More from Julienne Dweck</div><div class="lrow"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener"><span class="lk">Instagram</span>@juliennedweckstudio <span class="ar">↗</span></a><a href="https://www.juliennedweck.com" target="_blank" rel="noopener"><span class="lk">Website</span>juliennedweck.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Shabbat Abundance, part of the Abundance series, is a celebration of the joy, generosity, and ritual of the traditional Syrian Sephardic Shabbat table.</p></div></details>
   </div>
 </article>
-<article class="work" id="no-48" data-s="fortune chalme fabric mixed media">
+<article class="work" id="no-48" data-s="fortune chalme fabric ink on paper">
   <div class="pic"><img src="w-chalme-fabric.jpg" alt="Fabric by Fortune Chalme" loading="lazy"></div>
   <div class="info">
     <div class="num">48</div>
     <h2 class="artist">Fortune Chalme</h2>
     <h3 class="title"><i>Fabric</i>, 2023</h3>
-    <div class="meta"><div>Mixed media</div><div>24½ × 32 in.</div></div>
+    <div class="meta"><div>Ink on paper</div><div>24½ × 32 in.</div></div>
     <div class="price">$1,800</div>
-    <div class="links"><a href="https://instagram.com/gildedinleather" target="_blank" rel="noopener">@gildedinleather</a> <a href="https://gildedinleather.com" target="_blank" rel="noopener">gildedinleather.com</a></div>
+    <div class="links"><div class="lh">More from Fortune Chalme</div><div class="lrow"><a href="https://instagram.com/gildedinleather" target="_blank" rel="noopener"><span class="lk">Instagram</span>@gildedinleather <span class="ar">↗</span></a><a href="https://gildedinleather.com" target="_blank" rel="noopener"><span class="lk">Website</span>gildedinleather.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>1,400 Jewish stars ripped from us.</p></div></details>
   </div>
 </article>
-<article class="work" id="no-49" data-s="fortune chalme connected 1,400 jewish stars">
+<article class="work" id="no-49" data-s="fortune chalme connected ink on paper">
   <div class="pic"><img src="w-chalme-connected.jpg" alt="Connected by Fortune Chalme" loading="lazy"></div>
   <div class="info">
     <div class="num">49</div>
     <h2 class="artist">Fortune Chalme</h2>
     <h3 class="title"><i>Connected</i>, 2023</h3>
-    <div class="meta"><div>1,400 Jewish stars</div><div>24 × 32½ in.</div></div>
+    <div class="meta"><div>Ink on paper</div><div>24 × 32½ in.</div></div>
     <div class="price">$1,800</div>
-    <div class="links"><a href="https://instagram.com/gildedinleather" target="_blank" rel="noopener">@gildedinleather</a> <a href="https://gildedinleather.com" target="_blank" rel="noopener">gildedinleather.com</a></div>
+    <div class="links"><div class="lh">More from Fortune Chalme</div><div class="lrow"><a href="https://instagram.com/gildedinleather" target="_blank" rel="noopener"><span class="lk">Instagram</span>@gildedinleather <span class="ar">↗</span></a><a href="https://gildedinleather.com" target="_blank" rel="noopener"><span class="lk">Website</span>gildedinleather.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>1,400 Jewish stars, all connected, in memory of those murdered on October 7.</p></div></details>
   </div>
 </article>
@@ -665,7 +670,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>A Burning Soul</i></h3>
     <div class="meta"><div>Mixed media</div><div>47 × 40 in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -677,7 +682,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Around the World</i></h3>
     <div class="meta"><div>47¼ × 47¼ in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -689,7 +694,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Temple of Heroes</i></h3>
     <div class="meta"><div>Mixed media</div><div>63 × 39⅜ in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Created to remember, holding the memory of Jewish families from Hungary.</p></div></details>
   </div>
 </article>
@@ -701,7 +706,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Hungary, 1944</i></h3>
     <div class="meta"><div>Mixed media</div><div>47¼ × 47¼ in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -713,7 +718,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>The Little Princess &amp; the Lion</i></h3>
     <div class="meta"></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -725,7 +730,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Geula</i></h3>
     <div class="meta"><div>Pointillism</div><div>39⅜ × 27⅝ in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -737,7 +742,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Two Souls, One Life</i></h3>
     <div class="meta"><div>27⅝ × 19¾ in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -749,7 +754,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Hitbodedut</i></h3>
     <div class="meta"><div>Pointillism on canvas</div><div>28 × 20 in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -761,7 +766,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Birkat Habait</i></h3>
     <div class="meta"><div>Pointillism</div><div>23 × 16 in.</div></div>
     
-    <div class="links"><a href="https://www.ubabmad.com" target="_blank" rel="noopener">ubabmad.com</a></div>
+    <div class="links"><div class="lh">More from UBAB MAD</div><div class="lrow"><a href="https://www.ubabmad.com" target="_blank" rel="noopener"><span class="lk">Website</span>ubabmad.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -773,7 +778,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Between the Blue (series of 5)</i>, 2019</h3>
     <div class="meta"><div>Cyanotype on paper</div><div>11 × 15 in. each</div></div>
     <div class="price">$1,500 each · $7,500 set</div>
-    <div class="links"><a href="https://taliahlati.my.canva.site/interiors" target="_blank" rel="noopener">taliahlati.my.canva.site</a></div>
+    <div class="links"><div class="lh">More from Taliah Lati</div><div class="lrow"><a href="https://taliahlati.my.canva.site/interiors" target="_blank" rel="noopener"><span class="lk">Website</span>taliahlati.my.canva.site <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>My work explores the tension between precision and imperfection, using the cyanotype process to transform quiet seascapes into tactile, one-of-a-kind compositions where painterly borders become part of the image itself. Through repetition, the work invites viewers to question their perception of imperfection, suggesting that variation rather than uniformity is what gives both art and the natural world their beauty. Each piece balances deep indigo tones, light, and negative space to create a quiet dialogue between photography and painting, capturing the fleeting nature of time, memory, and place.</p></div></details>
   </div>
 </article>
@@ -785,7 +790,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Road</i>, 2024–25</h3>
     <div class="meta"><div>Oil</div><div>48 × 36 in.</div></div>
     <div class="price">$8,000</div>
-    <div class="links"><a href="https://instagram.com/dianakurzartist" target="_blank" rel="noopener">@dianakurzartist</a> <a href="https://www.dianakurz.com" target="_blank" rel="noopener">dianakurz.com</a></div>
+    <div class="links"><div class="lh">More from Diana Kurz</div><div class="lrow"><a href="https://instagram.com/dianakurzartist" target="_blank" rel="noopener"><span class="lk">Instagram</span>@dianakurzartist <span class="ar">↗</span></a><a href="https://www.dianakurz.com" target="_blank" rel="noopener"><span class="lk">Website</span>dianakurz.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>I painted this in response to the events of October 7.</p></div></details>
   </div>
 </article>
@@ -797,7 +802,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Jerusalem Memories</i></h3>
     <div class="meta"><div>Mixed media</div><div>21½ × 28 in.</div></div>
     <div class="price">$2,000</div>
-    <div class="links"><a href="https://michalnachmanyart.com" target="_blank" rel="noopener">michalnachmanyart.com</a></div>
+    <div class="links"><div class="lh">More from Michal Nachmany</div><div class="lrow"><a href="https://michalnachmanyart.com" target="_blank" rel="noopener"><span class="lk">Website</span>michalnachmanyart.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>A mixed-media work with a map of Jerusalem, incorporating Hebrew lettering and biblical phrases such as “Let another praise you, and not your own mouth” and “If I forget thee, O Jerusalem.”</p></div></details>
   </div>
 </article>
@@ -809,18 +814,18 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Ben Ezra Synagogue, Cairo, Egypt 3</i>, 2023</h3>
     <div class="meta"><div>Charcoal and oil on canvas</div><div>55½ × 71 in.</div></div>
     <div class="price">$6,000</div>
-    <div class="links"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener">@rochsart</a></div>
+    <div class="links"><div class="lh">More from Rochelle Dweck</div><div class="lrow"><a href="https://instagram.com/rochsart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rochsart <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>The Ben Ezra Synagogue in Cairo, preserved as a historical site but no longer in use by Jews, holds a complex significance for my family and for Egyptian Jewry. My grandfather was expelled from Cairo at the age of 17, his belongings confiscated solely for being Jewish. Standing within this synagogue during a visit, I felt the weight of both preservation and absence, the grandeur of its architecture set against the void left by its displaced community. This painting, with its bold colors and immersive scale, invites viewers to step into this space, experiencing its beauty while also confronting the reality of exile. The Ben Ezra Synagogue, once home to the Cairo Geniza and countless Jewish texts, stands as both a testament to Jewish life in Egypt and a reminder of the displacement endured.</p></div></details>
   </div>
 </article>
-<article class="work" id="no-63" data-s="allie fallack title to come painting">
-  <div class="pic"><div class="noimg">Image to come</div></div>
+<article class="work" id="no-63" data-s="allie fallack big swans acrylic on canvas">
+  <div class="pic"><img src="w-allie-swans.jpg" alt="Big Swans by Allie Fallack" loading="lazy"></div>
   <div class="info">
     <div class="num">63</div>
     <h2 class="artist">Allie Fallack</h2>
-    <h3 class="title"><i>Title to come</i></h3>
-    <div class="meta"><div>Painting</div><div>72 × 60 in.</div></div>
-    
+    <h3 class="title"><i>Big Swans</i>, 2026</h3>
+    <div class="meta"><div>Acrylic on canvas</div><div>60 × 72 in.</div></div>
+    <div class="price">$1,650</div>
     <div class="links"></div>
     
   </div>
@@ -833,7 +838,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Eden</i>, 2026</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>48 × 48 in.</div></div>
     <div class="price">$5,000</div>
-    <div class="links"><a href="https://instagram.com/shelleyshamah" target="_blank" rel="noopener">@shelleyshamah</a> <a href="https://shelleyshamah.com" target="_blank" rel="noopener">shelleyshamah.com</a></div>
+    <div class="links"><div class="lh">More from Shelley Shamah</div><div class="lrow"><a href="https://instagram.com/shelleyshamah" target="_blank" rel="noopener"><span class="lk">Instagram</span>@shelleyshamah <span class="ar">↗</span></a><a href="https://shelleyshamah.com" target="_blank" rel="noopener"><span class="lk">Website</span>shelleyshamah.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -845,7 +850,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>You Don’t Belong Here</i>, 2026</h3>
     <div class="meta"><div>Acrylic on canvas</div><div>24 × 18 in.</div></div>
     <div class="price">$1,400</div>
-    <div class="links"><a href="https://instagram.com/shelleyshamah" target="_blank" rel="noopener">@shelleyshamah</a> <a href="https://shelleyshamah.com" target="_blank" rel="noopener">shelleyshamah.com</a></div>
+    <div class="links"><div class="lh">More from Shelley Shamah</div><div class="lrow"><a href="https://instagram.com/shelleyshamah" target="_blank" rel="noopener"><span class="lk">Instagram</span>@shelleyshamah <span class="ar">↗</span></a><a href="https://shelleyshamah.com" target="_blank" rel="noopener"><span class="lk">Website</span>shelleyshamah.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>I started this piece after realizing that Mad Men is, underneath everything, a story about hiding. Everyone in that world is polishing a version of themselves that will be accepted, and as a Jew, I recognized the instinct right away.</p><p>The two women stand composed, their heads covered, their faces calm. Yet they look straight out at us, as if they know we’re searching for what’s underneath. One keeps her hands behind her back, holding something in reserve.</p><p>Chanukah is often told as a story of war, but it’s also about a culture so appealing and so powerful that blending in felt easier than holding on. Madison Avenue asked the same thing in the 1960s, just in better tailoring.</p><p>Chanukah teaches that a small light, kept burning, is enough. This painting asks what it costs to keep ours lit, and what it costs to extinguish it.</p></div></details>
   </div>
 </article>
@@ -893,7 +898,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Yoshitomo Nara x Mitzvah Girls (set of 4)</i>, 2026</h3>
     <div class="meta"><div>Ceramic stoneware plates</div><div>8 in. diameter each</div></div>
     <div class="price">$500</div>
-    <div class="links"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener">@ariellehadadart</a> <a href="https://ariellehadadart.com" target="_blank" rel="noopener">ariellehadadart.com</a></div>
+    <div class="links"><div class="lh">More from Arielle Hadad Eliau</div><div class="lrow"><a href="https://instagram.com/ariellehadadart" target="_blank" rel="noopener"><span class="lk">Instagram</span>@ariellehadadart <span class="ar">↗</span></a><a href="https://ariellehadadart.com" target="_blank" rel="noopener"><span class="lk">Website</span>ariellehadadart.com <span class="ar">↗</span></a></div></div>
     <details><summary>About the work</summary><div class="desc"><p>Inspired by the work of Japanese artist Yoshitomo Nara, this series of plates reimagines his iconic, wide-eyed girls through the lens of Jewish identity and tradition. Known for their rebellious expressions and provocative imagery, I turn Nara’s girls into Mitzvah Girls, trading their usual objects for symbols of Jewish life and ritual, from blowing the shofar and lighting the menorah to baking challah and shaking the lulav and etrog.</p></div></details>
   </div>
 </article>
@@ -905,7 +910,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Large Bowl</i>, 2026</h3>
     <div class="meta"><div>Ceramic</div><div>10 × 10 × 2 in.</div></div>
     <div class="price">$180</div>
-    <div class="links"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener">@fortunesmud</a></div>
+    <div class="links"><div class="lh">More from Fortune Laboz</div><div class="lrow"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener"><span class="lk">Instagram</span>@fortunesmud <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -917,7 +922,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Small Bowl I</i>, 2026</h3>
     <div class="meta"><div>Ceramic</div><div>6 × 6 × 2 in.</div></div>
     <div class="price">$80</div>
-    <div class="links"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener">@fortunesmud</a></div>
+    <div class="links"><div class="lh">More from Fortune Laboz</div><div class="lrow"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener"><span class="lk">Instagram</span>@fortunesmud <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -929,7 +934,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Small Bowl II</i>, 2026</h3>
     <div class="meta"><div>Ceramic</div><div>6 × 6 × 2 in.</div></div>
     <div class="price">$80</div>
-    <div class="links"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener">@fortunesmud</a></div>
+    <div class="links"><div class="lh">More from Fortune Laboz</div><div class="lrow"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener"><span class="lk">Instagram</span>@fortunesmud <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -940,7 +945,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h2 class="artist">Allie Saada</h2>
     <h3 class="title"><i>Ceramic vase (title to come)</i></h3>
     <div class="meta"><div>Hand-painted ceramic</div></div>
-    
+    <div class="price">$350</div>
     <div class="links"></div>
     
   </div>
@@ -953,7 +958,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Kill the Choir</i>, 2024</h3>
     <div class="meta"><div>Paper, marker, pencil, mirror paper, paper and fabric scraps, puff paint, glue and synthetic hair</div><div>28 × 6 in.</div></div>
     <div class="price">$575</div>
-    <div class="links"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener">@rina__newyork</a></div>
+    <div class="links"><div class="lh">More from Rina Dweck</div><div class="lrow"><a href="https://instagram.com/rina__newyork" target="_blank" rel="noopener"><span class="lk">Instagram</span>@rina__newyork <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -965,7 +970,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Title to come</i></h3>
     <div class="meta"><div>9 × 11 in.</div></div>
     
-    <div class="links"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener">@fortunesmud</a></div>
+    <div class="links"><div class="lh">More from Fortune Laboz</div><div class="lrow"><a href="https://instagram.com/fortunesmud" target="_blank" rel="noopener"><span class="lk">Instagram</span>@fortunesmud <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -977,7 +982,7 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
     <h3 class="title"><i>Beyond</i></h3>
     <div class="meta"><div>36 × 24 in.</div></div>
     
-    <div class="links"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener">@juliennedweckstudio</a> <a href="https://www.juliennedweck.com" target="_blank" rel="noopener">juliennedweck.com</a></div>
+    <div class="links"><div class="lh">More from Julienne Dweck</div><div class="lrow"><a href="https://instagram.com/juliennedweckstudio" target="_blank" rel="noopener"><span class="lk">Instagram</span>@juliennedweckstudio <span class="ar">↗</span></a><a href="https://www.juliennedweck.com" target="_blank" rel="noopener"><span class="lk">Website</span>juliennedweck.com <span class="ar">↗</span></a></div></div>
     
   </div>
 </article>
@@ -989,6 +994,7 @@ const q=document.getElementById('q'),a=document.getElementById('a'),items=[...do
 function f(){const t=q.value.trim().toLowerCase(),ar=a.value.toLowerCase();let n=0;
 items.forEach(el=>{const s=el.dataset.s;const ok=(!t||s.includes(t))&&(!ar||s.startsWith(ar+' '));el.style.display=ok?'':'none';if(ok)n++});
 empty.style.display=n?'none':'block';}
-q.addEventListener('input',f);a.addEventListener('change',()=>{f();window.scrollTo({top:document.querySelector('.tools').offsetTop,behavior:'smooth'})});
+q.addEventListener('input',f);
+if(location.hash){const t=document.querySelector(location.hash);if(t)setTimeout(()=>t.scrollIntoView({block:'start'}),60)}a.addEventListener('change',()=>{f();window.scrollTo({top:document.querySelector('.tools').offsetTop,behavior:'smooth'})});
 </script>
 </body></html>
