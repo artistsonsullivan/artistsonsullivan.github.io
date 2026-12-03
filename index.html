@@ -55,6 +55,14 @@ footer{max-width:860px;margin:0 auto;padding:30px 22px 60px;font-size:13px;color
   .work{grid-template-columns:1fr;gap:16px;padding:28px 0}
   .pic img{max-height:420px;margin:0 auto}
 }
+
+.work.scanned{position:relative;background:#f6f3ec;box-shadow:0 0 0 14px #f6f3ec;border-bottom-color:transparent}
+.work.scanned::before{content:"You scanned this work";position:absolute;top:8px;left:0;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a6d3b}
+.scanbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:#1a1a1a;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font-size:14px;box-shadow:0 4px 18px rgba(0,0,0,.18);max-width:calc(100% - 28px);white-space:nowrap}
+.scanbar button{font:inherit;border:0;border-radius:999px;cursor:pointer}
+.scanbar .all{background:#fff;color:#1a1a1a;padding:6px 14px}
+.scanbar .x{background:transparent;color:#bbb;padding:4px 8px;font-size:18px;line-height:1}
+@media (max-width:620px){.work.scanned{box-shadow:0 0 0 10px #f6f3ec}.scanbar{font-size:13px}}
 </style></head>
 <body>
 <header>
@@ -990,5 +998,20 @@ function f(){const t=q.value.trim().toLowerCase(),ar=a.value.toLowerCase();let n
 items.forEach(el=>{const s=el.dataset.s;const ok=(!t||s.includes(t))&&(!ar||s.startsWith(ar+' '));el.style.display=ok?'':'none';if(ok)n++});
 empty.style.display=n?'none':'block';}
 q.addEventListener('input',f);a.addEventListener('change',()=>{f();window.scrollTo({top:document.querySelector('.tools').offsetTop,behavior:'smooth'})});
+
+(function(){
+  const m=location.hash.match(/^#no-(\d+)$/); if(!m) return;
+  const el=document.getElementById('no-'+m[1]); if(!el) return;
+  el.classList.add('scanned');
+  document.querySelectorAll('img[loading="lazy"]').forEach(im=>{if(im.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)im.loading='eager'});
+  let moved=false; const go=()=>{if(!moved)el.scrollIntoView({block:'start'})};
+  ['wheel','touchmove','keydown'].forEach(e=>addEventListener(e,()=>moved=true,{once:true,passive:true}));
+  go(); addEventListener('load',go); setTimeout(go,600); setTimeout(go,1500);
+  const bar=document.createElement('div'); bar.className='scanbar';
+  bar.innerHTML='<span>No. '+m[1]+' of '+items.length+'</span><button class="all">Browse all works</button><button class="x" aria-label="Close">×</button>';
+  document.body.appendChild(bar);
+  bar.querySelector('.all').onclick=()=>{moved=true;bar.remove();window.scrollTo({top:document.getElementById('list').getBoundingClientRect().top+scrollY-80,behavior:'smooth'})};
+  bar.querySelector('.x').onclick=()=>bar.remove();
+})();
 </script>
 </body></html>
