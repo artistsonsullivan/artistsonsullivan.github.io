@@ -1,0 +1,4 @@
+{
+  "_help": "Paste each work's checkout or bid link from the payment platform here, keyed by catalogue number. mode is buy or bid. Set sold to true once a work sells.",
+  "items": {}
+}
